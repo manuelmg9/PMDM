@@ -9,6 +9,8 @@ import android.widget.TextView;
 import androidx.annotation.NonNull;
 import androidx.recyclerview.widget.RecyclerView;
 
+import com.bumptech.glide.Glide;
+
 import java.util.List;
 
 public class PeliculaAdapter extends RecyclerView.Adapter<PeliculaAdapter.PeliculaViewHolder> {
@@ -45,7 +47,9 @@ public class PeliculaAdapter extends RecyclerView.Adapter<PeliculaAdapter.Pelicu
         Pelicula pelicula = lista.get(position);
         holder.tvTitulo.setText(pelicula.getTitulo());
         holder.tvAnio.setText(pelicula.getAnio());
-        holder.ivImagen.setImageResource(pelicula.getImagen());
+        Glide.with(holder.itemView)
+                .load(pelicula.getImagen())
+                .into(holder.ivImagen);
     }
 
     @Override

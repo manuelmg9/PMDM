@@ -27,9 +27,9 @@ public class MainActivity extends AppCompatActivity {
             return insets;
         });
 
-        lista.add(new Pelicula("Titanic", "1997", R.mipmap.ic_launcher));
-        lista.add(new Pelicula("Avatar", "2009", R.mipmap.ic_launcher));
-        lista.add(new Pelicula("Coco", "2017", R.mipmap.ic_launcher));
+        lista.add(new Pelicula("Titanic", "1997", "https://picsum.photos/id/1011/300/300"));
+        lista.add(new Pelicula("Avatar", "2009", "https://picsum.photos/id/1015/300/300"));
+        lista.add(new Pelicula("Coco", "2017", "https://picsum.photos/id/1018/300/300"));
 
         RecyclerView rv = findViewById(R.id.rvPeliculas);
         rv.setLayoutManager(new LinearLayoutManager(this));
