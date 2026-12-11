@@ -24,3 +24,5 @@ dependencyResolutionManagement {
 
 rootProject.name = "layoutsmanuel"
 include(":app")
+include(":app")
+ 
